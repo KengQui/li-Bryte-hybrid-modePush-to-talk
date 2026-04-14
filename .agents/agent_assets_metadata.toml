@@ -1,0 +1,14 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "6HM8Q-OltU2TTe61SmZ-m"
+uri = "file://project-export.tar.gz"
+type = "unspecified"
+title = "Bryte Chat Project Export"
+
+[[outputs]]
+id = "PE_G0YCAztzXJ49Hw5Tv8"
+uri = "file://chat-export.tar.gz"
+type = "unspecified"
+title = "Chat Experience Export (post-Start button)"
